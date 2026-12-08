@@ -1,19 +1,106 @@
-# React + Vite
+# E-Book — Digital Reading Library
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, modern multi-page digital reading library website built with **React**, **Vite**, **React Router**, and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Responsive Navigation & Layout**: Sticky navigation bar with active route highlighting, collapsible mobile menu, and a structured footer (`Navbar`, `Footer`, `Layout`).
+- **Home Page (`/`)**: Hero showcase (*The Art of Reading*), browsable book categories (*Fiction*, *Self Growth*, *Technology*, *Travel*), featured books grid (*Atomic Habits*, *The Alchemist*, *The Hobbit*, *Deep Work*) with an interactive book preview modal, and library statistics.
+- **About Page (`/about`)**: Story overview, key metrics, core principles (*Simplicity*, *Discovery*, *Quality*), mission & vision cards, and call-to-action.
+- **Contact Page (`/contact`)**: Contact details, support hours, and an interactive message form integrated with Formspree with inline submission feedback.
+- **Authentication Pages (`/signin`, `/signup`)**: Responsive Sign In and Create Account views with form validation (including password confirmation) and toast confirmation notifications.
+- **404 Page (`*`)**: Custom fallback page for unknown routes with navigation back to Home.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- **Frontend**: [React 19](https://react.dev/) + [React Compiler](https://react.dev/learn/react-compiler)
+- **Build Tool**: [Vite 8](https://vite.dev/)
+- **Routing**: [React Router DOM 7](https://reactrouter.com/)
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) (`@tailwindcss/vite`)
+- **Linting**: [ESLint 10](https://eslint.org/)
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+## Project Structure
 
-## Expanding the ESLint configuration
+```text
+E-Book/
+├── public/
+│   └── favicon.svg
+├── src/
+│   ├── assets/
+│   │   └── favicon.svg
+│   ├── components/
+│   │   ├── layouts/
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Layout.jsx
+│   │   │   └── Navbar.jsx
+│   │   ├── pages/
+│   │   │   ├── About.jsx
+│   │   │   ├── Contact.jsx
+│   │   │   ├── Home.jsx
+│   │   │   ├── NotFound.jsx
+│   │   │   ├── SignIn.jsx
+│   │   │   └── SignUp.jsx
+│   │   └── views/
+│   │       ├── About/
+│   │       │   ├── AboutCTA.jsx
+│   │       │   ├── AboutHero.jsx
+│   │       │   ├── AboutStory.jsx
+│   │       │   ├── MissionVision.jsx
+│   │       │   └── Principles.jsx
+│   │       ├── Contact/
+│   │       │   ├── ContactForm.jsx
+│   │       │   ├── ContactHero.jsx
+│   │       │   └── ContactInfo.jsx
+│   │       ├── Home/
+│   │       │   ├── Categories.jsx
+│   │       │   ├── FeaturedBooks.jsx
+│   │       │   ├── Hero.jsx
+│   │       │   └── StatsBanner.jsx
+│   │       ├── SignIn/
+│   │       │   └── SignInForm.jsx
+│   │       └── SignUp/
+│   │           └── SignUpForm.jsx
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── eslint.config.js
+├── index.html
+├── package.json
+└── vite.config.js
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+### Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone <your-repository-url>
+   cd E-Book
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+### Available Scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Starts the Vite development server with Hot Module Replacement (HMR) |
+| `npm run build` | Builds the production bundle into `dist/` |
+| `npm run preview` | Previews the production build locally |
+| `npm run lint` | Runs ESLint across the project |
+
+## Author
+
+- **Muhammad Shahzaib Rasheed** — `mshahzaibrasheed43@gmail.com`
